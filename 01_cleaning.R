@@ -62,6 +62,7 @@ birds_f <- birds_morpho |>
         filter(!is.na(Sex)) |> 
         group_by(species.name.birdlife) |> 
         filter(n_distinct(Sex) > 1) |> 
-        mutate(Sex = factor(Sex))
+        mutate(Sex = factor(Sex)) |> 
+        ungroup()
 
 saveRDS(birds_f, file = "input/celan_morpho.RDS")
