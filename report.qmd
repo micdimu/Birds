@@ -1,0 +1,63 @@
+---
+title: "Birds report"
+format: html
+editor: visual
+bibliography: references.bib
+---
+
+```{r}
+#| echo: false
+#| warning: false
+#| message: false
+
+library(tidyverse)
+library(sf)
+library(terra)
+
+
+```
+
+## Introduction
+
+Birds are strongly affected by climate change [@lv2026].
+
+## Materials and Methods
+
+Data were retrieved from [Zenodo archive](https://datadryad.org/dataset/doi:10.5061/dryad.1zcrjdg57)
+
+### Study area
+
+@fig-maps shows the distribution maps of the occurrence locations of *Regulus pippi*
+
+```{r}
+#| label: fig-maps
+#| fig-cap: Spatial distribution of <i>Regulus pippi</i>
+#| fig-height: 5
+#| fig-width: 10
+#| warning: false
+#| message: false
+#| echo: true
+
+fig1 <- readRDS("Output/figure_01.rds")
+
+fig1
+
+
+
+```
+
+@fig-mapsJPEG shows the same figure but read as JPEG
+
+```{r}
+#| label: fig-mapsJPEG
+#| fig-cap: Spatial distribution of <i>Regulus pippi</i>
+#| fig-height: 5
+#| fig-width: 10
+#| warning: false
+#| message: false
+#| echo: false
+
+
+knitr::include_graphics("Output/Figure/Figure_01.jpeg")
+
+```
